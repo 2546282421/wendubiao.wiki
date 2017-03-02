@@ -36,7 +36,7 @@ String dateStr, ret;
 void temper(int s){
    u8g.setFont(u8g_font_5x8);
    u8g.setPrintPos(pkj, 64); 
-  u8g.print(s);
+   u8g.print(s);
 }
 void read()
 {
